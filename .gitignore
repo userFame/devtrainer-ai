@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+*.log
+.DS_Store
+.vite
+
+# throwaway validation script (safe to delete)
+_*.mjs
